@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  .link {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+h1{
+  background-color:#540e0e;
+  color: white;
+  border-radius: 5px;
+  font-family: Times New Roman;
+  font-size: 25px;
+}
+h2{
+  color: white ;
+  border-radius: 5px;
+  font-family: Arial;
+  text-align: center;
+  background-color: #052b69;
+}
+#border-of-image1{
+  border-radius: 10px;
+}
+#border-of-image2{
+  border-radius: 10px;
+}
+.link:hover {
+    color: white;
+    background-color: darkblue;
+    border-radius: 5px;
+}
+  body {
+    background-color:#454a52;
+    color:white;
+  }
+table {
+    background-color:white;
+    width: 100%;
+    border-radius: 5px;
+}
+td {
+    text-align: center;
+}
+
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+a:hover {
+    color:white; 
+    background-color:red; 
+    border-radius: 5px;
+}
+</body>
+</html>
